@@ -1,0 +1,16 @@
+# fastapi
+# uvicorn
+# python-multipart
+# torch
+# torchvision
+# pillow
+# numpy
+# minio
+# psycopg2-binary
+fastapi
+uvicorn
+python-multipart
+pillow
+numpy
+minio
+psycopg2-binary
